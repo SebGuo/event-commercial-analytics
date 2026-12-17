@@ -1,0 +1,4 @@
+/index.html linguist-generated=true
+/results/index.html linguist-generated=true
+*.sql linguist-detectable=true
+*.sql linguist-language=SQL
