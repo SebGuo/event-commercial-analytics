@@ -1,0 +1,25 @@
+id,host,plan_delay,vendor_delay,responses,promoters,detractors,calls
+E1,Core team,0,1,61,19,31,50
+E2,Core team,0,2,80,20,40,71
+E3,Core team,0,0,53,16,20,49
+E4,Core team,0,0,40,18,16,64
+E5,Core team,2,1,99,27,47,87
+E6,Core team,0,0,189,65,82,166
+E7,Core team,0,0,179,56,80,168
+E8,Core team,0,0,31,9,12,61
+M001,Ambassador,2,0,17,5,9,13
+M003,Ambassador,0,0,19,10,5,12
+M014,Ambassador,0,0,17,6,8,14
+M015,Ambassador,0,0,19,5,7,23
+M024,Ambassador,0,0,19,12,4,16
+M031,Ambassador,0,0,20,4,9,19
+M032,Ambassador,1,0,14,2,3,19
+M042,Ambassador,0,0,18,5,5,18
+M047,Ambassador,0,1,19,4,12,14
+M048,Ambassador,0,0,20,7,8,21
+M049,Ambassador,0,0,18,4,7,17
+M064,Ambassador,0,0,13,2,8,13
+M065,Ambassador,0,0,16,4,7,11
+M066,Ambassador,0,0,14,4,7,18
+M082,Ambassador,0,0,18,6,2,21
+M083,Ambassador,0,0,17,5,12,16

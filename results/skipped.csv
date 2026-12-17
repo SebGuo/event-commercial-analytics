@@ -1,0 +1,70 @@
+id,day,city,pair,reason
+M052,2025-03-04,London,,Not launched
+M018,2025-03-05,Madrid,,Travel rotation
+M035,2025-03-05,Paris,,Not launched
+M069,2025-03-05,Munich,,Not launched
+M053,2025-03-11,London,,Not launched
+M002,2025-03-12,Barcelona,,Major event week
+M019,2025-03-12,Madrid,,Major event week
+M036,2025-03-12,Paris,,Not launched
+M070,2025-03-12,Munich,,Not launched
+M054,2025-03-18,London,,Not launched
+M020,2025-03-19,Madrid,,Travel rotation
+M037,2025-03-19,Paris,,Not launched
+M071,2025-03-19,Munich,,Not launched
+M055,2025-03-25,London,ETHUSDT,Not launched
+M004,2025-03-26,Barcelona,ETHUSDT,Promotion
+M021,2025-03-26,Madrid,ETHUSDT,Promotion
+M038,2025-03-26,Paris,ETHUSDT,Not launched
+M072,2025-03-26,Munich,ETHUSDT,Not launched
+M056,2025-04-01,London,ETHUSDT,Not launched
+M005,2025-04-02,Barcelona,ETHUSDT,Travel rotation
+M022,2025-04-02,Madrid,ETHUSDT,Travel rotation
+M039,2025-04-02,Paris,ETHUSDT,Promotion
+M073,2025-04-02,Munich,ETHUSDT,Not launched
+M057,2025-04-08,London,,Not launched
+M006,2025-04-09,Barcelona,,Major event week
+M023,2025-04-09,Madrid,,Major event week
+M040,2025-04-09,Paris,,Major event week
+M074,2025-04-09,Munich,,Not launched
+M058,2025-04-15,London,,Not launched
+M007,2025-04-16,Barcelona,,Travel rotation
+M041,2025-04-16,Paris,,Travel rotation
+M075,2025-04-16,Munich,,Not launched
+M059,2025-04-22,London,,Not launched
+M008,2025-04-23,Barcelona,,Travel rotation
+M025,2025-04-23,Madrid,,Travel rotation
+M076,2025-04-23,Munich,,Not launched
+M060,2025-04-29,London,,Not launched
+M009,2025-04-30,Barcelona,,Major event week
+M026,2025-04-30,Madrid,,Major event week
+M043,2025-04-30,Paris,,Major event week
+M077,2025-04-30,Munich,,Not launched
+M061,2025-05-06,London,BTCUSDT,Promotion
+M010,2025-05-07,Barcelona,BTCUSDT,Promotion
+M027,2025-05-07,Madrid,BTCUSDT,Travel rotation
+M044,2025-05-07,Paris,BTCUSDT,Travel rotation
+M078,2025-05-07,Munich,BTCUSDT,Not launched
+M062,2025-05-13,London,BTCUSDT,Travel rotation
+M011,2025-05-14,Barcelona,BTCUSDT,Promotion
+M028,2025-05-14,Madrid,BTCUSDT,Promotion
+M045,2025-05-14,Paris,BTCUSDT,Travel rotation
+M079,2025-05-14,Munich,BTCUSDT,Not launched
+M063,2025-05-20,London,,Major event week
+M012,2025-05-21,Barcelona,,Major event week
+M029,2025-05-21,Madrid,,Major event week
+M046,2025-05-21,Paris,,Major event week
+M080,2025-05-21,Munich,,Not launched
+M013,2025-05-28,Barcelona,,Travel rotation
+M030,2025-05-28,Madrid,,Travel rotation
+M081,2025-05-28,Munich,,Not launched
+M067,2025-06-17,London,ETHUSDT,Promotion
+M016,2025-06-18,Barcelona,ETHUSDT,Promotion
+M033,2025-06-18,Madrid,ETHUSDT,Promotion
+M050,2025-06-18,Paris,ETHUSDT,Promotion
+M084,2025-06-18,Munich,ETHUSDT,Promotion
+M068,2025-06-24,London,ETHUSDT,Promotion
+M017,2025-06-25,Barcelona,ETHUSDT,Promotion
+M034,2025-06-25,Madrid,ETHUSDT,Promotion
+M051,2025-06-25,Paris,ETHUSDT,Promotion
+M085,2025-06-25,Munich,ETHUSDT,Promotion
