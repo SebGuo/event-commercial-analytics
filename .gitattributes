@@ -1,7 +1,7 @@
-/index.html linguist-generated=true
-/results/index.html linguist-generated=true
-*.sql linguist-detectable=true
-*.sql linguist-language=SQL
+# Exclude the dashboard presentation layer from repository language statistics.
+*.html linguist-detectable=false
+index.html linguist-generated=true
+template.html linguist-documentation=true
 
-# Keep the dashboard template visible in diffs but out of language statistics.
-/template.html -linguist-detectable
+# Count the analytical SQL source files.
+*.sql linguist-detectable=true linguist-language=SQL
