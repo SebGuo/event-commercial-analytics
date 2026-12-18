@@ -1,14 +1,14 @@
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **02** &nbsp; / &nbsp; Commercial strategy
+
 # Commercial Strategy & Investment Prioritisation
 
 **Budget allocation and incremental revenue across international events and market pilots**
 
-Sebastian Guo · January–June 2025 · SQL · Python · SQLite · Scenario analysis
+**[Live dashboard ↗](https://sebguo.github.io/event-commercial-analytics/)** · [SQL calculations](sql/review.sql) · [Post-event results](results/review.csv) · [Cost ledger](results/spending.csv)
 
 Which events merit another round of funding once we account for existing customer activity, staff travel and dependence on large accounts?
 
-**Case scope** · Eight events in Spain, France and the UAE · €160,000 planning budget before travel · Separate five-city pilot · Synthetic records
-
-[Live Dashboard](https://sebguo.github.io/event-commercial-analytics/) · [SQL calculations](sql/review.sql) · [Post-event results](results/review.csv) · [Cost ledger](results/spending.csv)
+**Jan–Jun 2025** · Eight events in Spain, France and the UAE · €160,000 planning budget before travel · Separate five-city pilot · Synthetic records
 
 ## Executive summary
 
