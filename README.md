@@ -2,11 +2,19 @@
 
 **Sebastian Guo · January–June 2025 · Python, SQL, SQLite and JavaScript**
 
-[Dashboard file](index.html) · [SQL calculations](sql/review.sql) · [Post-event results](results/review.csv) · [Cost ledger](results/spending.csv)
+[Live Dashboard](https://sebguo.github.io/event-commercial-analytics/) · [SQL calculations](sql/review.sql) · [Post-event results](results/review.csv) · [Cost ledger](results/spending.csv)
 
 Which events still look attractive once we account for existing customer activity, partner payouts and staff travel?
 
 This portfolio study draws on my experience running European community events and international conference programmes. The public dataset is generated. It uses reported operating benchmarks for eight events, 1,200+ visits, 85% attendance and 40% registration among prospects. Specific dates, headcounts, transactions, vendor quotes, controls, exchange rates and resulting decisions are illustrative. No company exports or identifying customer data are included.
+
+**January–June 2025.** The eight events in Spain, France and the UAE carried a combined planning budget of €160,000 before staff travel. All eight reached D30 by 30 June. The five-city meetup pilot began in March and is tracked separately. The 40% conversion rate uses only attendees who had no platform account when they arrived.
+
+The [July–December UK growth study](https://github.com/SebGuo/exchange-growth-analytics) examines digital acquisition and channel profitability. Its accounts, budgets and revenue are independent of this study.
+
+## From attendance to revenue
+
+Track check-in, platform registration and first paid trade separately. The registration denominator includes only prospects at check-in. D1, D3, D7, D21 and D30 follow the event date. The UK study instead measures trading retention from first paid trade. Both exclude waived volume and keep pending VPN checks separate from confirmed abuse. No cross-project identity matching is assumed.
 
 ## What I would investigate first
 
@@ -26,7 +34,7 @@ The March–June pilot opens Barcelona and Madrid in March, Paris in April, Lond
 
 ## Open or publish
 
-Download the repository and open **index.html** in a browser. The report works offline and contains its own data. GitHub's file viewer shows HTML source. For GitHub Pages publish the repository root on main. The dashboard is the home page. After deployment, add the live URL to the repository Website field.
+Download the repository and open **index.html** in a browser. The report works offline and contains its own data. GitHub's file viewer shows HTML source.
 
 Start with **D0–D30**, then select **Conference** and a city. Use **Incrementality** to compare adjusted and observed results. Export table downloads the visible tables as CSV blocks. The meetup bridge and planning scenarios have their own scope.
 
