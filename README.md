@@ -6,6 +6,8 @@
 
 **[Live dashboard ↗](https://sebguo.github.io/event-commercial-analytics/)** · [SQL calculations](sql/review.sql) · [Post-event results](results/review.csv) · [Cost ledger](results/spending.csv)
 
+[![Eight-event investment analysis, trading activity and costs](dashboard-preview.jpg)](https://sebguo.github.io/event-commercial-analytics/)
+
 Which events merit another round of funding once we account for existing customer activity, staff travel and dependence on large accounts?
 
 **Jan–Jun 2025** · Eight events in Spain, France and the UAE · €160,000 planning budget before travel · Separate five-city pilot · Synthetic records
