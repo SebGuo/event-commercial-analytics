@@ -1,4 +1,4 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **02** &nbsp; / &nbsp; Commercial strategy
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **03** &nbsp; / &nbsp; Commercial strategy
 
 # Commercial Strategy & Investment Prioritisation
 
@@ -9,6 +9,8 @@
 Which events merit another round of funding once we account for existing customer activity, staff travel and dependence on large accounts?
 
 **Jan–Jun 2025** · Eight events in Spain, France and the UAE · €160,000 planning budget before travel · Separate five-city pilot · Synthetic records
+
+**Cost comparisons.** Supplier discounts, overall cost reductions and shorter delivery times use separate baselines. The model illustrates how to evaluate a renewal. It cannot verify historical savings or establish what caused them.
 
 ## Executive summary
 
