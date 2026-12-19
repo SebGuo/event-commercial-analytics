@@ -91,6 +91,19 @@ Select **Meetup → Channels** to compare local email, social posts, street post
 
 - **Planning.** City scores combine historical temperature and illustrative ratings weighted by audience and conference fit (20% each), flights and comfort (15% each), affordability and local presence (10% each), history and delivery (5% each). Refresh cost and flight quotes before use.
 
+### Venue and materials handoff
+
+For Paris I supported venue planning, layout questions and event materials. I also coordinated materials across European markets. The following checklist reconstructs how I would connect those decisions to the cost ledger.
+
+| Checkpoint | Delivery decision | Cost or measurement control |
+|---|---|---|
+| Before booking | Walk the route from entry to check-in and meeting areas. Confirm capacity, access times and setup labour. | Compare like-for-like quotes including setup and teardown. Record the cancellation deadline. |
+| Before dispatch | Check local copy, print dimensions, receiving contact and delivery cutoff. Compare local print with cross-border shipping. | Assign one shipment ID. Split a shared cost across events once, with a documented allocation rule. |
+| Before doors open | Scan each channel QR code on two devices. Verify that staff can distinguish returning guests from new registrations. | Test the destination and source tag. Exclude staff scans from the funnel. |
+| After the event | Match supplier invoices and returned inventory to the brief. Record late changes. | Reconcile actual costs, then wait for the full paid-trade observation window before renewal. |
+
+A late venue change can invalidate both a printed map and the link behind its QR code. Retest the link before ordering a reprint and record any rush fee separately.
+
 ## Methodology and implementation
 
 ### Decision limits
