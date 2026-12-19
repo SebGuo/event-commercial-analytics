@@ -1,8 +1,8 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **03** &nbsp; / &nbsp; Commercial strategy
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **M03** &nbsp; / &nbsp; Commercial strategy
 
-# Commercial Strategy & Investment Prioritisation
+# Commercial Strategy & Investment
 
-**Budget allocation and incremental revenue across international events and market pilots**
+**Investment prioritisation, budget allocation and incremental revenue across international events and market pilots**
 
 **[Live dashboard ↗](https://sebguo.github.io/event-commercial-analytics/)** · [SQL calculations](sql/review.sql) · [Post-event results](results/review.csv) · [Cost ledger](results/spending.csv)
 
