@@ -1,4 +1,4 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **M03** &nbsp; / &nbsp; Commercial strategy
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **M03** &nbsp; / &nbsp; Commercial strategy &nbsp; / &nbsp; [Case study](https://sebguo.github.io/cases/m03/) · [Portfolio](https://sebguo.github.io/)
 
 # Commercial Strategy & Investment
 
