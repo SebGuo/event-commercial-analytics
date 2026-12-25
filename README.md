@@ -10,9 +10,17 @@
 
 Which events merit another round of funding once we account for existing customer activity, staff travel and dependence on large accounts?
 
-**Jan–Jun 2025** · Eight events in Spain, France and the UAE · €160,000 planning budget before travel · Separate five-city pilot · Synthetic records
+**MEXC responsibilities and results.** Managed €160,000 excluding staff travel. Negotiated 15% savings with 15 suppliers. Separately, a playbook adopted in five countries reduced delivery time by 35% and costs by 20%. The two cost measures have different baselines.
+
+**Jan 2025 – Jun 2025** · Eight events in Spain, France and the UAE · €160,000 planning budget before travel · Separate five-city pilot · Synthetic records
 
 **Cost comparisons.** Supplier discounts, overall cost reductions and shorter delivery times use separate baselines. The model illustrates how to evaluate a renewal. It cannot verify historical savings or establish what caused them.
+
+## Supplier renewal review
+
+[Reconciliation by category](results/supplier_review.csv) · [Python calculation](supplier_review.py) · [Renewal checklist](renewal.md)
+
+The reconstructed ledger puts venue payments €155.78 above approvals across eight events. Catering has the largest single excess (€92.37 at E4). Check the venue contracts for recurring charges and reconcile the E4 invoice before agreeing new terms. A difference at settlement alone cannot establish supplier fault.
 
 ## Executive summary
 
@@ -30,9 +38,9 @@ Which events merit another round of funding once we account for existing custome
 
 This portfolio study draws on my experience running European community events and international conference programmes. The public dataset is generated. It uses reported operating benchmarks for eight events, 1,200+ visits, 85% attendance and 40% registration among prospects. Specific dates, headcounts, transactions, vendor quotes, controls, exchange rates and resulting decisions are illustrative. No company exports or identifying customer data are included.
 
-**January–June 2025.** The eight events in Spain, France and the UAE carried a combined planning budget of €160,000 before staff travel. All eight reached D30 by 30 June. The five-city meetup pilot began in March and is tracked separately. The 40% conversion rate uses only attendees who had no platform account when they arrived.
+**Jan 2025 – Jun 2025.** The eight events in Spain, France and the UAE carried a combined planning budget of €160,000 before staff travel. All eight reached D30 by 30 June. The five-city meetup pilot began in March and is tracked separately. The 40% conversion rate uses only attendees who had no platform account when they arrived.
 
-The [July–December UK growth study](https://github.com/SebGuo/exchange-growth-analytics) examines digital acquisition and channel profitability. Its accounts, budgets and revenue are independent of this study.
+The [Jul 2025 – Dec 2025 UK growth study](https://github.com/SebGuo/exchange-growth-analytics) examines digital acquisition and channel profitability. Its accounts, budgets and revenue are independent of this study.
 
 ## Commercial performance
 
@@ -83,7 +91,7 @@ The [four pair windows](data/promotions.csv) are illustrative. The scheduler che
 
 ### Five-city pilot and pricing
 
-The March–June pilot opens Barcelona and Madrid in March, Paris in April, London in May and Munich in June. This rollout order is an example. Tuesday evenings apply in London and Wednesdays elsewhere. All 85 possible city-weeks reconcile to 26 pre-launch, 12 held back in major-event weeks, 14 removed by travel rotation, 17 additional promotion exclusions and 16 sessions held. A slot has one primary reason. Adjacent ISO weeks operate at half launched capacity rounded down, minimum one slot, before the promotion check. Pilot costs include a €90 local host allocation within each event budget. €5 per screened prospect reaching a first paid trade is charged once as a redeemed reward. Survey responses, follow-up, planning delays and supplier delays are generated illustrations. NPS is the percentage scoring 9–10 less the percentage scoring 0–6.
+The Mar 2025 – Jun 2025 pilot opens Barcelona and Madrid in March, Paris in April, London in May and Munich in June. This rollout order is an example. Tuesday evenings apply in London and Wednesdays elsewhere. All 85 possible city-weeks reconcile to 26 pre-launch, 12 held back in major-event weeks, 14 removed by travel rotation, 17 additional promotion exclusions and 16 sessions held. A slot has one primary reason. Adjacent ISO weeks operate at half launched capacity rounded down, minimum one slot, before the promotion check. Pilot costs include a €90 local host allocation within each event budget. €5 per screened prospect reaching a first paid trade is charged once as a redeemed reward. Survey responses, follow-up, planning delays and supplier delays are generated illustrations. NPS is the percentage scoring 9–10 less the percentage scoring 0–6.
 
 Select **Meetup → Channels** to compare local email, social posts, street posters and VIP or KOL referrals. A local email targets an existing account in the approximate city region. Only a city label is stored. The region does not establish residence or eligibility. A public RSVP needs no trading history. RSVP, physical attendance and exchange account creation are distinct outcomes. Contact and impression totals are unavailable, so channel conversion starts at RSVP.
 

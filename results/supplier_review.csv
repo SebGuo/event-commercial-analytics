@@ -1,0 +1,8 @@
+category,events,approved_eur,paid_eur,variance_eur,gross_above_approval_eur,largest_positive_gap_event,largest_positive_gap_eur
+Catering,8,55746.0,55849.93,103.93,158.97,E4,92.37
+Guest flights,4,12800.0,12820.24,20.24,20.50,E8,8.83
+Guest hotel,4,14560.0,14615.44,55.44,58.81,E7,33.04
+Guest transfers,8,5600.0,5604.01,4.01,11.27,E8,7.92
+Production,8,20046.50,20109.38,62.88,69.64,E4,27.13
+Redeemed credits,6,470.0,470.0,0.0,0,,0
+Venue,8,46775.19,46930.97,155.78,177.80,E8,60.04
