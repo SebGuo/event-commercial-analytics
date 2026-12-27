@@ -141,3 +141,10 @@ node test_dashboard.js
 ```
 
 [build.py](build.py) generates seeded records and loads SQLite in memory. Keep data/weather.csv in place. Daily trading rows are regenerated on each run. [template.html](template.html) holds the interface. The Node smoke test exercises the embedded script with a minimal document stub. It does not test pixel layout or actual browser downloads.
+
+
+### Try the analysis
+
+[Watch a 30-second example](https://sebguo.github.io/agent-skills/media/growth-autopsy-pro.mp4) · [Separate audience mix from conversion changes on Agensi](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=gh_m03_en_growth1)
+
+I sell these tools and may earn a commission on qualifying purchases through my Agensi links.
